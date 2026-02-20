@@ -1,0 +1,15 @@
+# Read about fixtures at https://api.rubyonrails.org/classes/ActiveRecord/FixtureSet.html
+
+one:
+  external_id: MyString
+  placed_at: MyString
+  datetime: MyString
+  locked_at: MyString
+  datetime: MyString
+
+two:
+  external_id: MyString
+  placed_at: MyString
+  datetime: MyString
+  locked_at: MyString
+  datetime: MyString
